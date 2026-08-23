@@ -35,8 +35,8 @@ A full-stack e-commerce application built with React and Spring Boot, featuring 
 - RAG (Retrieval-Augmented Generation)
 - PgVectorStore
 
-**Deployment**
-- Docker
+Demo Video : https://drive.google.com/file/d/12MK_HWYdB43kKZCFIjwO_TQ__hsq_sEr/view?usp=sharing
+
 
 ## Architecture
 
@@ -70,4 +70,7 @@ Ollama
      ↓
 AI Response
 
-Demo Video : https://drive.google.com/file/d/12MK_HWYdB43kKZCFIjwO_TQ__hsq_sEr/view?usp=sharing
+
+
+
+
